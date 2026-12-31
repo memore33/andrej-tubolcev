@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "updated": "2026-12-31",
+ "checkedOn": "2026-12-31",
+ "sections": [
+  {
+   "id": "cyprus",
+   "title": {
+    "uk": "Що діє на Кіпрі",
+    "ru": "Что действует на Кипре",
+    "en": "What applies in Cyprus"
+   },
+   "items": [
+    {
+     "id": "cy-term",
+     "title": {
+      "uk": "Захист на Кіпрі до 4 березня 2027",
+      "ru": "Защита на Кипре до 4 марта 2027",
+      "en": "Protection in Cyprus until 4 March 2027"
+     },
+     "text": {
+      "uk": "Якщо ви вже маєте тимчасовий захист на Кіпрі, його продовжено автоматично. Нову заяву подавати не потрібно.",
+      "ru": "Если у вас уже есть временная защита на Кипре, она продлена автоматически. Новую заявку подавать не нужно.",
+      "en": "If you already hold temporary protection in Cyprus, it was extended automatically. No new application is needed."
+     },
+     "source": {
+      "name": {
+       "uk": "УВКБ ООН, Кіпр",
+       "ru": "УВКБ ООН, Кипр",
+       "en": "UNHCR Cyprus"
+      },
+      "url": "https://help.unhcr.org/cyprus/people-arriving-from-ukraine/"
+     },
+     "checkedOn": "2026-12-29",
+     "until": "2027-03-04"
+    },
+    {
+     "id": "cy-after",
+     "title": {
+      "uk": "Після 4 березня 2027",
+      "ru": "После 4 марта 2027",
+      "en": "After 4 March 2027"
+     },
+     "text": {
+      "uk": "ЄС уже продовжив захист до 4 березня 2028. Як Кіпр оформить картки на цей рік, ми на сторінках, які змогли відкрити, поки не знайшли.",
+      "ru": "ЕС уже продлил защиту до 4 марта 2028. Как Кипр оформит карты на этот год, мы на страницах, которые смогли открыть, пока не нашли.",
+      "en": "The EU has already extended protection until 4 March 2028. How Cyprus will handle the cards for that year we have not found yet on the pages we could open."
+     },
+     "source": {
+      "name": {
+       "uk": "Рішення Ради ЄС 2026/1912",
+       "ru": "Решение Совета ЕС 2026/1912",
+       "en": "Council Decision (EU) 2026/1912"
+      },
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601912"
+     },
+     "checkedOn": "2026-11-25"
+    },
+    {
+     "id": "cy-who",
+     "title": {
+      "uk": "Кого це стосується",
+      "ru": "Кого это касается",
+      "en": "Who it is for"
+     },
+     "text": {
+      "uk": "Громадян України, які виїхали 24 лютого 2022 або пізніше, людей із міжнародним захистом в Україні, їхніх чоловіка чи дружину та дітей до 18 років, а також деяких осіб без громадянства.",
+      "ru": "Граждан Украины, выехавших 24 февраля 2022 или позже, людей с международной защитой в Украине, их супругов и детей до 18 лет, а также некоторых лиц без гражданства.",
+      "en": "Citizens of Ukraine who left on or after 24 February 2022, people with international protection in Ukraine, their spouses and children under 18, and some stateless people."
+     },
+     "source": {
+      "name": {
+       "uk": "Агентство ЄС з питань притулку, сторінка від 10.09.2025",
+       "ru": "Агентство ЕС по убежищу, страница от 10.09.2025",
+       "en": "EU Agency for Asylum, page of 10.09.2025"
+      },
+      "url": "https://dip.euaa.europa.eu/node/3587"
+     },
+     "checkedOn": "2026-11-09"
+    },
+    {
+     "id": "cy-apply",
+     "title": {
+      "uk": "Перша заява",
+      "ru": "Первая заявка",
+      "en": "First application"
+     },
+     "text": {
+      "uk": "Заяву приймає Служба притулку, головний офіс у Нікосії. Порядок у 2026 році змінювався, тому перед поїздкою уточніть його у службі.",
+      "ru": "Заявку принимает Служба убежища, главный офис в Никосии. Порядок в 2026 году менялся, поэтому перед поездкой уточните его в службе.",
+      "en": "The Asylum Service takes applications at its headquarters in Nicosia. The procedure changed in 2026, so check with the service before you travel."
+     },
+     "source": {
+      "name": {
+       "uk": "УВКБ ООН, Кіпр",
+       "ru": "УВКБ ООН, Кипр",
+       "en": "UNHCR Cyprus"
+      },
+      "url": "https://help.unhcr.org/cyprus/people-arriving-from-ukraine/"
+     },
+     "checkedOn": "2026-12-29"
+    },
+    {
+     "id": "cy-papers",
+     "title": {
+      "uk": "Які документи взяти",
+      "ru": "Какие документы взять",
+      "en": "Which papers to bring"
+     },
+     "text": {
+      "uk": "Паспорт, навіть прострочений, або посвідчення особи. Якщо є, сторінку зі штампом виїзду або першого в’їзду. Новим заявникам дивіться також пункт про військовий обов’язок.",
+      "ru": "Паспорт, даже просроченный, или удостоверение личности. Если есть, страницу со штампом выезда или первого въезда. Новым заявителям смотрите также пункт о воинской обязанности.",
+      "en": "A passport, even an expired one, or an ID card. If you have it, the page with the exit stamp or the first entry stamp. New applicants: see also the point on military duty."
+     },
+     "source": {
+      "name": {
+       "uk": "Агентство ЄС з питань притулку, сторінка від 10.09.2025",
+       "ru": "Агентство ЕС по убежищу, страница от 10.09.2025",
+       "en": "EU Agency for Asylum, page of 10.09.2025"
+      },
+      "url": "https://dip.euaa.europa.eu/node/3587"
+     },
+     "checkedOn": "2026-11-09"
+    },
+    {
+     "id": "cy-card",
+     "title": {
+      "uk": "Картка після рішення",
+      "ru": "Карта после решения",
+      "en": "The card after the decision"
+     },
+     "text": {
+      "uk": "Протягом 2 робочих днів після рішення здайте відбитки й фото в імміграційному відділі свого округу. Плати немає.",
+      "ru": "В течение 2 рабочих дней после решения сдайте отпечатки и фото в иммиграционном отделе своего округа. Пошлины нет.",
+      "en": "Within 2 working days of the decision give your fingerprints and photo at the immigration office of your district. There is no fee."
+     },
+     "source": {
+      "name": {
+       "uk": "Агентство ЄС з питань притулку, сторінка від 10.09.2025",
+       "ru": "Агентство ЕС по убежищу, страница от 10.09.2025",
+       "en": "EU Agency for Asylum, page of 10.09.2025"
+      },
+      "url": "https://dip.euaa.europa.eu/node/3587"
+     },
+     "checkedOn": "2026-11-09"
+    },
+    {
+     "id": "cy-work",
+     "title": {
+      "uk": "Робота",
+      "ru": "Работа",
+      "en": "Work"
+     },
+     "text": {
+      "uk": "Можна працювати за наймом або на себе на тих самих умовах, що й громадяни Кіпру. Якщо роботи немає, можна стати на облік в офісі праці.",
+      "ru": "Можно работать по найму или на себя на тех же условиях, что и граждане Кипра. Если работы нет, можно встать на учёт в офисе труда.",
+      "en": "You may work as an employee or for yourself on the same conditions as citizens of Cyprus. Without a job you can register at the Labour Office."
+     },
+     "source": {
+      "name": {
+       "uk": "Агентство ЄС з питань притулку, сторінка від 10.09.2025",
+       "ru": "Агентство ЕС по убежищу, страница от 10.09.2025",
+       "en": "EU Agency for Asylum, page of 10.09.2025"
+      },
+      "url": "https://dip.euaa.europa.eu/node/3587"
+     },
+     "checkedOn": "2026-11-09"
+    },
+    {
+     "id": "cy-health",
+     "title": {
+      "uk": "Лікар і лікарня",
+      "ru": "Врач и больница",
+      "en": "Doctor and hospital"
+     },
+     "text": {
+      "uk": "У державних лікарнях приймають безкоштовно. Візьміть підтвердження про тимчасовий захист або картку проживання.",
+      "ru": "В государственных больницах принимают бесплатно. Возьмите подтверждение о временной защите или вид на жительство.",
+      "en": "Public hospitals see you free of charge. Bring the confirmation of temporary protection or the residence permit."
+     },
+     "source": {
+      "name": {
+       "uk": "УВКБ ООН, Кіпр",
+       "ru": "УВКБ ООН, Кипр",
+       "en": "UNHCR Cyprus"
+      },
+      "url": "https://help.unhcr.org/cyprus/people-arriving-from-ukraine/"
+     },
+     "checkedOn": "2026-12-29"
+    },
+    {
+     "id": "cy-school",
+     "title": {
+      "uk": "Школа",
+      "ru": "Школа",
+      "en": "School"
+     },
+     "text": {
+      "uk": "Міністерство освіти має пояснення українською про початкову, середню, професійну та вищу освіту, а також контакти окружних відділів освіти.",
+      "ru": "У Министерства образования есть пояснения на украинском о начальной, средней, профессиональной и высшей школе, а также контакты окружных отделов образования.",
+      "en": "The Ministry of Education has guides in Ukrainian on primary, secondary, vocational and higher education, and the contacts of the district education offices."
+     },
+     "source": {
+      "name": {
+       "uk": "Міністерство освіти Кіпру",
+       "ru": "Министерство образования Кипра",
+       "en": "Ministry of Education of Cyprus"
+      },
+      "url": "https://www.moec.gov.cy/en/ukrainian_refugees.html"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "cy-rent",
+     "title": {
+      "uk": "Допомога з орендою",
+      "ru": "Помощь с арендой",
+      "en": "Help with rent"
+     },
+     "text": {
+      "uk": "Заяву на субсидію можуть подати ті, хто живе в готелі тимчасового розміщення. Питання про програму: безкоштовний номер 1450.",
+      "ru": "Заявку на субсидию могут подать те, кто живёт в гостинице временного размещения. Вопросы о программе: бесплатный номер 1450.",
+      "en": "People staying in a hotel for temporary accommodation can apply for the rent subsidy. Questions about the scheme: free number 1450."
+     },
+     "source": {
+      "name": {
+       "uk": "УВКБ ООН, Кіпр",
+       "ru": "УВКБ ООН, Кипр",
+       "en": "UNHCR Cyprus"
+      },
+      "url": "https://help.unhcr.org/cyprus/people-arriving-from-ukraine/"
+     },
+     "checkedOn": "2026-12-29"
+    },
+    {
+     "id": "cy-refusal",
+     "title": {
+      "uk": "Якщо відмовили",
+      "ru": "Если отказали",
+      "en": "If you are refused"
+     },
+     "text": {
+      "uk": "Рішення можна оскаржити протягом 30 днів в Адміністративному суді міжнародного захисту. Для цього може бути доступна безоплатна правова допомога.",
+      "ru": "Решение можно обжаловать в течение 30 дней в Административном суде международной защиты. Для этого может быть доступна бесплатная юридическая помощь.",
+      "en": "You can appeal within 30 days to the Administrative Court of International Protection. Legal aid may be available for that."
+     },
+     "source": {
+      "name": {
+       "uk": "Агентство ЄС з питань притулку, сторінка від 10.09.2025",
+       "ru": "Агентство ЕС по убежищу, страница от 10.09.2025",
+       "en": "EU Agency for Asylum, page of 10.09.2025"
+      },
+      "url": "https://dip.euaa.europa.eu/node/3587"
+     },
+     "checkedOn": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": "eu",
+   "title": {
+    "uk": "Що вирішив Євросоюз",
+    "ru": "Что решил Евросоюз",
+    "en": "What the EU has decided"
+   },
+   "items": [
+    {
+     "id": "eu-term",
+     "title": {
+      "uk": "В ЄС до 4 березня 2028",
+      "ru": "В ЕС до 4 марта 2028",
+      "en": "In the EU until 4 March 2028"
+     },
+     "text": {
+      "uk": "Тимчасовий захист для людей з України діє в ЄС до 4 березня 2028. Рішення про рік після 4 березня 2027 уже ухвалено.",
+      "ru": "Временная защита для людей из Украины действует в ЕС до 4 марта 2028. Решение о годе после 4 марта 2027 уже принято.",
+      "en": "Temporary protection for people from Ukraine runs in the EU until 4 March 2028. The year after 4 March 2027 has already been decided."
+     },
+     "source": {
+      "name": {
+       "uk": "Єврокомісія, 10.12.2026",
+       "ru": "Еврокомиссия, 10.12.2026",
+       "en": "European Commission, 10.12.2026"
+      },
+      "url": "https://home-affairs.ec.europa.eu/news/commission-adopts-revised-guidelines-temporary-protection-displaced-persons-ukraine-2026-12-10_en"
+     },
+     "checkedOn": "2026-12-14",
+     "until": "2028-03-04"
+    },
+    {
+     "id": "eu-duty",
+     "title": {
+      "uk": "Військовий обов’язок: нові заявники",
+      "ru": "Воинская обязанность: новые заявители",
+      "en": "Military duty: new applicants"
+     },
+     "text": {
+      "uk": "З 5 серпня 2026 новий заявник має підтвердити, що військовий обов’язок в Україні виконано або він його не стосується. Підходить, наприклад, штамп законного виїзду в паспорті або документ про звільнення від обов’язку.",
+      "ru": "С 5 августа 2026 новый заявитель должен подтвердить, что воинская обязанность в Украине выполнена или его не касается. Подходит, например, штамп законного выезда в паспорте или документ об освобождении.",
+      "en": "Since 5 August 2026 a new applicant has to show that military duties in Ukraine are met or do not concern them. A stamp of legal exit in the passport or a paper on exemption are examples of proof."
+     },
+     "source": {
+      "name": {
+       "uk": "Єврокомісія, 10.12.2026",
+       "ru": "Еврокомиссия, 10.12.2026",
+       "en": "European Commission, 10.12.2026"
+      },
+      "url": "https://home-affairs.ec.europa.eu/news/commission-adopts-revised-guidelines-temporary-protection-displaced-persons-ukraine-2026-12-10_en"
+     },
+     "checkedOn": "2026-12-14"
+    },
+    {
+     "id": "eu-holders",
+     "title": {
+      "uk": "Хто вже має захист",
+      "ru": "У кого защита уже есть",
+      "en": "If you already have protection"
+     },
+     "text": {
+      "uk": "Нова умова не стосується тих, хто мав тимчасовий захист до 5 серпня 2026 і зберіг його. Якщо статус втрачено, після нової заяви підтвердження можуть попросити.",
+      "ru": "Новое условие не касается тех, у кого временная защита была до 5 августа 2026 и сохранилась. Если статус потерян, при новой заявке подтверждение могут попросить.",
+      "en": "The new condition does not concern people who had temporary protection before 5 August 2026 and kept it. If the status was lost, proof may be asked for with a new application."
+     },
+     "source": {
+      "name": {
+       "uk": "Роз’яснення Єврокомісії C(2026) 8871",
+       "ru": "Разъяснения Еврокомиссии C(2026) 8871",
+       "en": "Commission guidelines C(2026) 8871"
+      },
+      "url": "https://data.consilium.europa.eu/doc/document/ST-17451-2026-INIT/en/pdf"
+     },
+     "checkedOn": "2026-12-18"
+    },
+    {
+     "id": "eu-one",
+     "title": {
+      "uk": "Захист лише в одній країні",
+      "ru": "Защита только в одной стране",
+      "en": "Protection in one country only"
+     },
+     "text": {
+      "uk": "Тимчасовий захист діє одночасно лише в одній країні ЄС. Якщо картка вже є, отримати другу в іншій країні не можна.",
+      "ru": "Временная защита действует одновременно только в одной стране ЕС. Если карта уже есть, получить вторую в другой стране нельзя.",
+      "en": "Temporary protection is valid in one EU country at a time. If you already hold a card, you cannot get a second one in another country."
+     },
+     "source": {
+      "name": {
+       "uk": "Єврокомісія: ваші права",
+       "ru": "Еврокомиссия: ваши права",
+       "en": "European Commission: your rights"
+      },
+      "url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-assistance-ukraine/information-people-fleeing-war-ukraine/fleeing-ukraine-your-rights-eu_en"
+     },
+     "checkedOn": "2026-10-26"
+    },
+    {
+     "id": "eu-travel",
+     "title": {
+      "uk": "Поїздки до країн Шенгену",
+      "ru": "Поездки в страны Шенгена",
+      "en": "Trips to Schengen countries"
+     },
+     "text": {
+      "uk": "Картка Кіпру не дає права їздити до інших країн Шенгену. Перевірте правила для свого паспорта: з біометричним зазвичай можна до 90 днів із 180.",
+      "ru": "Карта Кипра не даёт права ездить в другие страны Шенгена. Проверьте правила для своего паспорта: с биометрическим обычно можно до 90 дней из 180.",
+      "en": "The Cypriot card does not let you travel to other Schengen countries. Check the rules for your passport: with a biometric one it is usually up to 90 days in 180."
+     },
+     "source": {
+      "name": {
+       "uk": "Єврокомісія: поїздки",
+       "ru": "Еврокомиссия: поездки",
+       "en": "European Commission: travel"
+      },
+      "url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-assistance-ukraine/information-people-fleeing-war-ukraine/fleeing-ukraine-travel-inside-eu_en"
+     },
+     "checkedOn": "2026-12-02"
+    },
+    {
+     "id": "eu-ukraine",
+     "title": {
+      "uk": "Поїздка в Україну",
+      "ru": "Поездка в Украину",
+      "en": "A trip to Ukraine"
+     },
+     "text": {
+      "uk": "Країна може вирішити, що людина поїхала назовсім, і скасувати картку, якщо та довго відсутня без повідомлення. Строк кожна країна визначає сама. Запитайте Службу притулку до поїздки.",
+      "ru": "Страна может решить, что человек уехал насовсем, и отменить карту, если он долго отсутствует без уведомления. Срок каждая страна определяет сама. Спросите Службу убежища до поездки.",
+      "en": "A country may decide that you left for good and withdraw the card if you are away long without telling it. Each country sets the period itself. Ask the Asylum Service before you go."
+     },
+     "source": {
+      "name": {
+       "uk": "Роз’яснення Єврокомісії C(2026) 8871",
+       "ru": "Разъяснения Еврокомиссии C(2026) 8871",
+       "en": "Commission guidelines C(2026) 8871"
+      },
+      "url": "https://data.consilium.europa.eu/doc/document/ST-17451-2026-INIT/en/pdf"
+     },
+     "checkedOn": "2026-12-18"
+    },
+    {
+     "id": "eu-bank",
+     "title": {
+      "uk": "Банківський рахунок",
+      "ru": "Банковский счёт",
+      "en": "Bank account"
+     },
+     "text": {
+      "uk": "З тимчасовим захистом ви маєте доступ до банківських послуг, наприклад до базового рахунку.",
+      "ru": "С временной защитой у вас есть доступ к банковским услугам, например к базовому счёту.",
+      "en": "With temporary protection you have access to banking services, for example a basic account."
+     },
+     "source": {
+      "name": {
+       "uk": "Єврокомісія: ваші права",
+       "ru": "Еврокомиссия: ваши права",
+       "en": "European Commission: your rights"
+      },
+      "url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-assistance-ukraine/information-people-fleeing-war-ukraine/fleeing-ukraine-your-rights-eu_en"
+     },
+     "checkedOn": "2026-10-26"
+    },
+    {
+     "id": "eu-asylum",
+     "title": {
+      "uk": "Заява на притулок",
+      "ru": "Заявка на убежище",
+      "en": "Asylum application"
+     },
+     "text": {
+      "uk": "Попросити міжнародний захист можна будь-коли. На час розгляду тимчасовий захист можуть призупинити, а після відмови поновити.",
+      "ru": "Попросить международную защиту можно в любое время. На время рассмотрения временную защиту могут приостановить, а после отказа восстановить.",
+      "en": "You can ask for international protection at any time. Temporary protection may be paused while it is examined and resumed after a refusal."
+     },
+     "source": {
+      "name": {
+       "uk": "Єврокомісія: ваші права",
+       "ru": "Еврокомиссия: ваши права",
+       "en": "European Commission: your rights"
+      },
+      "url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-assistance-ukraine/information-people-fleeing-war-ukraine/fleeing-ukraine-your-rights-eu_en"
+     },
+     "checkedOn": "2026-10-26"
+    },
+    {
+     "id": "eu-next",
+     "title": {
+      "uk": "Інший вид на проживання",
+      "ru": "Другой вид на жительство",
+      "en": "Another residence permit"
+     },
+     "text": {
+      "uk": "ЄС радить країнам полегшити перехід на дозвіл за роботою, навчанням або родиною. Деякі дозволи не можна мати разом із тимчасовим захистом, тому спершу порівняйте права.",
+      "ru": "ЕС советует странам облегчить переход на вид на жительство по работе, учёбе или семье. Некоторые нельзя иметь вместе с временной защитой, поэтому сначала сравните права.",
+      "en": "The EU advises countries to ease the move to a permit for work, study or family. Some cannot be held together with temporary protection, so compare the rights first."
+     },
+     "source": {
+      "name": {
+       "uk": "Рекомендація Ради ЄС від 16.09.2025",
+       "ru": "Рекомендация Совета ЕС от 16.09.2025",
+       "en": "Council Recommendation of 16.09.2025"
+      },
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32025H05129"
+     },
+     "checkedOn": "2026-12-16"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "id": "ch-2026-12-10",
+   "date": "2026-12-10",
+   "title": {
+    "uk": "Єврокомісія пояснила нові правила",
+    "ru": "Еврокомиссия разъяснила новые правила",
+    "en": "The Commission explained the new rules"
+   },
+   "text": {
+    "uk": "Уточнено, якими документами новий заявник показує законний виїзд і військовий обов’язок. Тих, хто вже має захист, це не змінює.",
+    "ru": "Уточнено, какими документами новый заявитель показывает законный выезд и воинскую обязанность. Для тех, у кого защита уже есть, ничего не меняется.",
+    "en": "It is now clearer which papers show a legal exit and military duty for a new applicant. Nothing changes for people who already have protection."
+   },
+   "source": {
+    "name": {
+     "uk": "Єврокомісія, 10.12.2026",
+     "ru": "Еврокомиссия, 10.12.2026",
+     "en": "European Commission, 10.12.2026"
+    },
+    "url": "https://home-affairs.ec.europa.eu/news/commission-adopts-revised-guidelines-temporary-protection-displaced-persons-ukraine-2026-12-10_en"
+   }
+  },
+  {
+   "id": "ch-2026-08-05",
+   "date": "2026-08-05",
+   "title": {
+    "uk": "Нова умова для нових заявників",
+    "ru": "Новое условие для новых заявителей",
+    "en": "A new condition for new applicants"
+   },
+   "text": {
+    "uk": "З цього дня новий заявник має підтвердити, що військовий обов’язок в Україні виконано або він його не стосується.",
+    "ru": "С этого дня новый заявитель должен подтвердить, что воинская обязанность в Украине выполнена или его не касается.",
+    "en": "From this day a new applicant has to show that military duties in Ukraine are met or do not concern them."
+   },
+   "source": {
+    "name": {
+     "uk": "Єврокомісія, 10.12.2026",
+     "ru": "Еврокомиссия, 10.12.2026",
+     "en": "European Commission, 10.12.2026"
+    },
+    "url": "https://home-affairs.ec.europa.eu/news/commission-adopts-revised-guidelines-temporary-protection-displaced-persons-ukraine-2026-12-10_en"
+   }
+  },
+  {
+   "id": "ch-2026-08-04",
+   "date": "2026-08-04",
+   "title": {
+    "uk": "Захист в ЄС продовжено до 4 березня 2028",
+    "ru": "Защита в ЕС продлена до 4 марта 2028",
+    "en": "EU protection extended until 4 March 2028"
+   },
+   "text": {
+    "uk": "Рішення Ради ЄС опубліковано. Воно діє для року, що починається 5 березня 2027.",
+    "ru": "Решение Совета ЕС опубликовано. Оно действует для года, который начинается 5 марта 2027.",
+    "en": "The Council decision was published. It covers the year that starts on 5 March 2027."
+   },
+   "source": {
+    "name": {
+     "uk": "Рішення Ради ЄС 2026/1912",
+     "ru": "Решение Совета ЕС 2026/1912",
+     "en": "Council Decision (EU) 2026/1912"
+    },
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601912"
+   }
+  }
+ ]
+}
