@@ -1,0 +1,381 @@
+{
+ "version": 1,
+ "updated": "2026-12-31",
+ "checkedOn": "2026-12-31",
+ "sections": [
+  {
+   "id": "renewal",
+   "title": {
+    "uk": "Продовження посвідки",
+    "ru": "Продление вида на жительство",
+    "en": "Renewing a residence permit"
+   },
+   "items": [
+    {
+     "id": "rp-online",
+     "title": {
+      "uk": "З 1 січня 2027 лише онлайн",
+      "ru": "С 1 января 2027 только онлайн",
+      "en": "From 1 January 2027 online only"
+     },
+     "text": {
+      "uk": "Продовження посвідки для частини категорій приймають лише через портал gov.cy. Особисто такі заяви більше не беруть.",
+      "ru": "Продление вида на жительство для части категорий принимают только через портал gov.cy. Лично такие заявления больше не берут.",
+      "en": "For some categories the renewal of a residence permit is accepted only through the gov.cy portal. Such applications are no longer taken in person."
+     },
+     "source": {
+      "name": {
+       "uk": "Міністерство міграції Кіпру, 14.10.2026",
+       "ru": "Министерство миграции Кипра, 14.10.2026",
+       "en": "Migration ministry of Cyprus, 14.10.2026"
+      },
+      "url": "https://www.gov.cy/en/migration/full-transition-to-the-online-submission-of-applications-for-the-renewal-of-certain-residence-permits-from-1-january-2027/"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "rp-who",
+     "title": {
+      "uk": "Кого це стосується",
+      "ru": "Кого это касается",
+      "en": "Who it is for"
+     },
+     "text": {
+      "uk": "Робота за наймом, домашня робота, працівники компаній з іноземною участю, довгострокові резиденти, а також родини довгострокових резидентів і працівників таких компаній.",
+      "ru": "Работа по найму, домашняя работа, сотрудники компаний с иностранным участием, долгосрочные резиденты, а также семьи долгосрочных резидентов и сотрудников таких компаний.",
+      "en": "Employment, domestic work, staff of companies of foreign interests, long-term residents, and the families of long-term residents and of staff of such companies."
+     },
+     "source": {
+      "name": {
+       "uk": "Міністерство міграції Кіпру, 14.10.2026",
+       "ru": "Министерство миграции Кипра, 14.10.2026",
+       "en": "Migration ministry of Cyprus, 14.10.2026"
+      },
+      "url": "https://www.gov.cy/en/migration/full-transition-to-the-online-submission-of-applications-for-the-renewal-of-certain-residence-permits-from-1-january-2027/"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "rp-login",
+     "title": {
+      "uk": "Що потрібно для подачі",
+      "ru": "Что нужно для подачи",
+      "en": "What you need to apply"
+     },
+     "text": {
+      "uk": "Підтверджений обліковий запис CY Login. Сервіс призначено для продовження в того самого роботодавця.",
+      "ru": "Подтверждённая учётная запись CY Login. Сервис рассчитан на продление у того же работодателя.",
+      "en": "A verified CY Login account. The service is meant for a renewal with the same employer."
+     },
+     "source": {
+      "name": {
+       "uk": "Міністерство міграції Кіпру, 14.10.2026",
+       "ru": "Министерство миграции Кипра, 14.10.2026",
+       "en": "Migration ministry of Cyprus, 14.10.2026"
+      },
+      "url": "https://www.gov.cy/en/migration/full-transition-to-the-online-submission-of-applications-for-the-renewal-of-certain-residence-permits-from-1-january-2027/"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "rp-deadline",
+     "title": {
+      "uk": "До якого дня подати",
+      "ru": "До какого дня подать",
+      "en": "The last day to apply"
+     },
+     "text": {
+      "uk": "Онлайн можна подати до дня закінчення посвідки включно. Хто не встиг, втрачає право законно жити на Кіпрі. Департамент радить не чекати останнього дня.",
+      "ru": "Онлайн можно подать по день окончания вида на жительство включительно. Кто не успел, теряет право законно жить на Кипре. Департамент советует не ждать последнего дня.",
+      "en": "You can apply online up to and including the day the permit expires. Whoever misses it loses the right to stay legally in Cyprus. The department advises not to wait for the last day."
+     },
+     "source": {
+      "name": {
+       "uk": "Міграційний департамент, 29.12.2026",
+       "ru": "Департамент миграции, 29.12.2026",
+       "en": "Migration Department, 29.12.2026"
+      },
+      "url": "https://www.gov.cy/mip-md/en/uncategorized/revised-deadline-for-online-submission-of-residence-permit-renewal-applications/"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "rp-exception",
+     "title": {
+      "uk": "Коли ще приймуть особисто",
+      "ru": "Когда ещё примут лично",
+      "en": "When it is still taken in person"
+     },
+     "text": {
+      "uk": "Лише у двох випадках: ви намагалися подати онлайн до закінчення посвідки, але завадив технічний збій, або подати не вдається через затримку іншого відомства.",
+      "ru": "Только в двух случаях: вы пытались подать онлайн до окончания вида на жительство, но помешал технический сбой, или подать не получается из-за задержки другого ведомства.",
+      "en": "Only in two cases: you tried to apply online before the permit expired and a technical fault stopped you, or a delay at another authority keeps you from applying."
+     },
+     "source": {
+      "name": {
+       "uk": "Міграційний департамент, 29.12.2026",
+       "ru": "Департамент миграции, 29.12.2026",
+       "en": "Migration Department, 29.12.2026"
+      },
+      "url": "https://www.gov.cy/mip-md/en/uncategorized/revised-deadline-for-online-submission-of-residence-permit-renewal-applications/"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "rp-not",
+     "title": {
+      "uk": "Кому онлайн не підходить",
+      "ru": "Кому онлайн не подходит",
+      "en": "Who cannot use it"
+     },
+     "text": {
+      "uk": "Онлайн-продовження не діє для членів родин громадян Кіпру, громадян ЄС та ЄЕЗ і британців за угодою про Brexit.",
+      "ru": "Онлайн-продление не действует для членов семей граждан Кипра, граждан ЕС и ЕЭЗ и британцев по соглашению о Brexit.",
+      "en": "The online renewal is not for family members of citizens of Cyprus, of EU and EEA citizens and of British citizens under the Brexit agreement."
+     },
+     "source": {
+      "name": {
+       "uk": "Міграційний департамент, 19.12.2025",
+       "ru": "Департамент миграции, 19.12.2025",
+       "en": "Migration Department, 19.12.2025"
+      },
+      "url": "https://www.gov.cy/mip-md/en/documents/appointments/"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "rp-help",
+     "title": {
+      "uk": "Допомога з онлайн-подачею",
+      "ru": "Помощь с онлайн-подачей",
+      "en": "Help with applying online"
+     },
+     "text": {
+      "uk": "Телефони Міграційного департаменту: 22308699 і 22308697.",
+      "ru": "Телефоны Департамента миграции: 22308699 и 22308697.",
+      "en": "Phones of the Migration Department: 22308699 and 22308697."
+     },
+     "source": {
+      "name": {
+       "uk": "Міграційний департамент, 29.12.2026",
+       "ru": "Департамент миграции, 29.12.2026",
+       "en": "Migration Department, 29.12.2026"
+      },
+      "url": "https://www.gov.cy/mip-md/en/uncategorized/revised-deadline-for-online-submission-of-residence-permit-renewal-applications/"
+     },
+     "checkedOn": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "appointments",
+   "title": {
+    "uk": "Запис і прийом",
+    "ru": "Запись и приём",
+    "en": "Appointments and offices"
+   },
+   "items": [
+    {
+     "id": "ap-nicosia",
+     "title": {
+      "uk": "Нікосія: зазвичай без запису",
+      "ru": "Никосия: обычно без записи",
+      "en": "Nicosia: usually no appointment"
+     },
+     "text": {
+      "uk": "Подача, біометрія й отримання документів у порядку черги, пн-пт 08:00-14:30, вхід до 14:00. Для деяких категорій запис потрібен, вони перелічені на сторінці.",
+      "ru": "Подача, биометрия и получение документов в порядке очереди, пн-пт 08:00-14:30, вход до 14:00. Для некоторых категорий запись нужна, они перечислены на странице.",
+      "en": "Applications, biometrics and collection in order of arrival, Mon-Fri 08:00-14:30, entry until 14:00. Some categories need an appointment, the page lists them."
+     },
+     "source": {
+      "name": {
+       "uk": "Міграційний департамент, 19.12.2025",
+       "ru": "Департамент миграции, 19.12.2025",
+       "en": "Migration Department, 19.12.2025"
+      },
+      "url": "https://www.gov.cy/mip-md/en/documents/appointments/"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "ap-when",
+     "title": {
+      "uk": "Інші округи: за записом",
+      "ru": "Другие округа: по записи",
+      "en": "Other districts: by appointment"
+     },
+     "text": {
+      "uk": "Надішліть запит не пізніше ніж за 1 місяць до закінчення посвідки чи візи. На родину один запит. Відповідь приходить за 5 робочих днів, повторювати не потрібно.",
+      "ru": "Отправьте запрос не позже чем за 1 месяц до окончания вида на жительство или визы. На семью один запрос. Ответ приходит за 5 рабочих дней, повторять не нужно.",
+      "en": "Send the request no later than 1 month before the permit or visa expires. One request per family. The answer comes within 5 working days, do not send it again."
+     },
+     "source": {
+      "name": {
+       "uk": "Пам’ятка про запис, грудень 2026",
+       "ru": "Памятка о записи, декабрь 2026",
+       "en": "Leaflet on appointments, December 2026"
+      },
+      "url": "https://www.gov.cy/media/sites/174/2026/12/Appointment-at-the-PAIDU.pdf"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "ap-limassol",
+     "title": {
+      "uk": "Лімасол",
+      "ru": "Лимассол",
+      "en": "Limassol"
+     },
+     "text": {
+      "uk": "Запит на запис: migrationlim@md.mip.gov.cy. Телефони 25805650, 25805210. Адреса: 223 Franklin Roosevelt Ave, 3046. Прийом пн-пт 7:30-13:30.",
+      "ru": "Запрос на запись: migrationlim@md.mip.gov.cy. Телефоны 25805650, 25805210. Адрес: 223 Franklin Roosevelt Ave, 3046. Приём пн-пт 7:30-13:30.",
+      "en": "Appointment request: migrationlim@md.mip.gov.cy. Phones 25805650, 25805210. Address: 223 Franklin Roosevelt Ave, 3046. Open Mon-Fri 7:30-13:30."
+     },
+     "source": {
+      "name": {
+       "uk": "Пам’ятка про запис, грудень 2026",
+       "ru": "Памятка о записи, декабрь 2026",
+       "en": "Leaflet on appointments, December 2026"
+      },
+      "url": "https://www.gov.cy/media/sites/174/2026/12/Appointment-at-the-PAIDU.pdf"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "ap-larnaca",
+     "title": {
+      "uk": "Ларнака",
+      "ru": "Ларнака",
+      "en": "Larnaca"
+     },
+     "text": {
+      "uk": "Запит на запис: migrationlar@md.mip.gov.cy. Телефони 24804236, 24804238. Адреса: Piale Pasha, 6027. Прийом пн-пт 7:30-13:30.",
+      "ru": "Запрос на запись: migrationlar@md.mip.gov.cy. Телефоны 24804236, 24804238. Адрес: Piale Pasha, 6027. Приём пн-пт 7:30-13:30.",
+      "en": "Appointment request: migrationlar@md.mip.gov.cy. Phones 24804236, 24804238. Address: Piale Pasha, 6027. Open Mon-Fri 7:30-13:30."
+     },
+     "source": {
+      "name": {
+       "uk": "Пам’ятка про запис, грудень 2026",
+       "ru": "Памятка о записи, декабрь 2026",
+       "en": "Leaflet on appointments, December 2026"
+      },
+      "url": "https://www.gov.cy/media/sites/174/2026/12/Appointment-at-the-PAIDU.pdf"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "ap-paphos",
+     "title": {
+      "uk": "Пафос",
+      "ru": "Пафос",
+      "en": "Paphos"
+     },
+     "text": {
+      "uk": "Запит на запис: migrationpaphos@md.mip.gov.cy. Телефони 26806222, 26806215. Адреса: 22 Eleftheriou Venizelou & Kaniggos, 8021. Прийом пн-пт 7:30-13:30.",
+      "ru": "Запрос на запись: migrationpaphos@md.mip.gov.cy. Телефоны 26806222, 26806215. Адрес: 22 Eleftheriou Venizelou & Kaniggos, 8021. Приём пн-пт 7:30-13:30.",
+      "en": "Appointment request: migrationpaphos@md.mip.gov.cy. Phones 26806222, 26806215. Address: 22 Eleftheriou Venizelou & Kaniggos, 8021. Open Mon-Fri 7:30-13:30."
+     },
+     "source": {
+      "name": {
+       "uk": "Пам’ятка про запис, грудень 2026",
+       "ru": "Памятка о записи, декабрь 2026",
+       "en": "Leaflet on appointments, December 2026"
+      },
+      "url": "https://www.gov.cy/media/sites/174/2026/12/Appointment-at-the-PAIDU.pdf"
+     },
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "ap-famagusta",
+     "title": {
+      "uk": "Фамагуста",
+      "ru": "Фамагуста",
+      "en": "Famagusta"
+     },
+     "text": {
+      "uk": "Запит на запис: migrationfamm@md.mip.gov.cy. Телефони 23803286, 23803288. Адреса: 31 Giorgou Papadopoulou, Paralimni, 5282. Прийом пн-пт 7:30-13:30.",
+      "ru": "Запрос на запись: migrationfamm@md.mip.gov.cy. Телефоны 23803286, 23803288. Адрес: 31 Giorgou Papadopoulou, Paralimni, 5282. Приём пн-пт 7:30-13:30.",
+      "en": "Appointment request: migrationfamm@md.mip.gov.cy. Phones 23803286, 23803288. Address: 31 Giorgou Papadopoulou, Paralimni, 5282. Open Mon-Fri 7:30-13:30."
+     },
+     "source": {
+      "name": {
+       "uk": "Пам’ятка про запис, грудень 2026",
+       "ru": "Памятка о записи, декабрь 2026",
+       "en": "Leaflet on appointments, December 2026"
+      },
+      "url": "https://www.gov.cy/media/sites/174/2026/12/Appointment-at-the-PAIDU.pdf"
+     },
+     "checkedOn": "2026-12-31"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "id": "rch-2026-12-29",
+   "date": "2026-12-29",
+   "title": {
+    "uk": "Подати онлайн можна до останнього дня",
+    "ru": "Подать онлайн можно до последнего дня",
+    "en": "You can apply online up to the last day"
+   },
+   "text": {
+    "uk": "Вимогу подавати на продовження щонайменше за 30 днів до закінчення скасовано.",
+    "ru": "Требование подавать на продление минимум за 30 дней до окончания отменено.",
+    "en": "The rule to apply for renewal at least 30 days before the expiry is gone."
+   },
+   "source": {
+    "name": {
+     "uk": "Міграційний департамент, 29.12.2026",
+     "ru": "Департамент миграции, 29.12.2026",
+     "en": "Migration Department, 29.12.2026"
+    },
+    "url": "https://www.gov.cy/mip-md/en/uncategorized/revised-deadline-for-online-submission-of-residence-permit-renewal-applications/"
+   }
+  },
+  {
+   "id": "rch-2026-12-23",
+   "date": "2026-12-23",
+   "title": {
+    "uk": "Нові адреси для запису",
+    "ru": "Новые адреса для записи",
+    "en": "New addresses for appointments"
+   },
+   "text": {
+    "uk": "З 1 січня 2027 запит на запис надсилають на нову пошту свого округу. Старі адреси замінено.",
+    "ru": "С 1 января 2027 запрос на запись отправляют на новую почту своего округа. Старые адреса заменены.",
+    "en": "From 1 January 2027 appointment requests go to the new address of your district. The old ones are replaced."
+   },
+   "source": {
+    "name": {
+     "uk": "Міграційний департамент, 23.12.2026",
+     "ru": "Департамент миграции, 23.12.2026",
+     "en": "Migration Department, 23.12.2026"
+    },
+    "url": "https://www.gov.cy/mip-md/en/uncategorized/announcement-regarding-new-email-addresses-for-scheduling-appointments-at-the-aliens-and-immigration-district-units/"
+   }
+  },
+  {
+   "id": "rch-2026-10-14",
+   "date": "2026-10-14",
+   "title": {
+    "uk": "Продовження переходить в онлайн",
+    "ru": "Продление переходит в онлайн",
+    "en": "Renewals move online"
+   },
+   "text": {
+    "uk": "З 1 січня 2027 для частини категорій приймають лише онлайн-заяви.",
+    "ru": "С 1 января 2027 для части категорий принимают только онлайн-заявления.",
+    "en": "From 1 January 2027 only online applications are taken for some categories."
+   },
+   "source": {
+    "name": {
+     "uk": "Міністерство міграції Кіпру, 14.10.2026",
+     "ru": "Министерство миграции Кипра, 14.10.2026",
+     "en": "Migration ministry of Cyprus, 14.10.2026"
+    },
+    "url": "https://www.gov.cy/en/migration/full-transition-to-the-online-submission-of-applications-for-the-renewal-of-certain-residence-permits-from-1-january-2027/"
+   }
+  }
+ ]
+}
