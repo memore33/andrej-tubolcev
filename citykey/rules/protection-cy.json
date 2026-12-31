@@ -19,20 +19,42 @@
       "en": "Protection in Cyprus until 4 March 2027"
      },
      "text": {
-      "uk": "Якщо ви вже маєте тимчасовий захист на Кіпрі, його продовжено автоматично. Нову заяву подавати не потрібно.",
-      "ru": "Если у вас уже есть временная защита на Кипре, она продлена автоматически. Новую заявку подавать не нужно.",
-      "en": "If you already hold temporary protection in Cyprus, it was extended automatically. No new application is needed."
+      "uk": "Якщо Кіпр уже надав вам тимчасовий захист, його продовжено автоматично. Нова заява і нова біометрична посвідка на проживання не потрібні.",
+      "ru": "Если Кипр уже дал вам временную защиту, она продлена автоматически. Новое заявление и новый биометрический вид на жительство не нужны.",
+      "en": "If Cyprus has already granted you temporary protection, it was extended automatically. No new application and no new biometric permit are needed."
      },
      "source": {
       "name": {
-       "uk": "УВКБ ООН, Кіпр",
-       "ru": "УВКБ ООН, Кипр",
-       "en": "UNHCR Cyprus"
+       "uk": "Служба у справах притулку Кіпру, 17.06.2026",
+       "ru": "Служба убежища Кипра, 17.06.2026",
+       "en": "Asylum Service of Cyprus, 17.06.2026"
       },
-      "url": "https://help.unhcr.org/cyprus/people-arriving-from-ukraine/"
+      "url": "https://www.gov.cy/mip-as/en/temporary-protection-extension-announcement/"
      },
-     "checkedOn": "2026-12-29",
+     "checkedOn": "2026-12-31",
      "until": "2027-03-04"
+    },
+    {
+     "id": "cy-notice",
+     "title": {
+      "uk": "Повідомлення про продовження",
+      "ru": "Уведомление о продлении",
+      "en": "The extension notice"
+     },
+     "text": {
+      "uk": "Його видає головний офіс Служби у справах притулку в Нікосії. Візьміть посвідку на проживання, паспорт і, якщо є, свідоцтва про шлюб та народження дітей. Уся родина приходить особисто, крім неповнолітніх дітей.",
+      "ru": "Его выдаёт центральный офис Службы убежища в Никосии. Возьмите вид на жительство, паспорт и, если есть, свидетельства о браке и рождении детей. Вся семья приходит лично, кроме несовершеннолетних детей.",
+      "en": "The head office of the Asylum Service in Nicosia gives it out. Bring the residence permit, passport and, if you have them, marriage and birth certificates. The whole family comes in person, except minor children."
+     },
+     "source": {
+      "name": {
+       "uk": "Служба у справах притулку Кіпру, 17.06.2026",
+       "ru": "Служба убежища Кипра, 17.06.2026",
+       "en": "Asylum Service of Cyprus, 17.06.2026"
+      },
+      "url": "https://www.gov.cy/mip-as/en/temporary-protection-extension-announcement/"
+     },
+     "checkedOn": "2026-12-31"
     },
     {
      "id": "cy-after",
@@ -42,8 +64,8 @@
       "en": "After 4 March 2027"
      },
      "text": {
-      "uk": "ЄС уже продовжив захист до 4 березня 2028. Як Кіпр оформить картки на цей рік, ми на сторінках, які змогли відкрити, поки не знайшли.",
-      "ru": "ЕС уже продлил защиту до 4 марта 2028. Как Кипр оформит карты на этот год, мы на страницах, которые смогли открыть, пока не нашли.",
+      "uk": "ЄС уже продовжив захист до 4 березня 2028. Як Кіпр оформить документи на цей рік, ми на сторінках, які змогли відкрити, поки не знайшли.",
+      "ru": "ЕС уже продлил защиту до 4 марта 2028. Как Кипр оформит документы на этот год, мы на страницах, которые смогли открыть, пока не нашли.",
       "en": "The EU has already extended protection until 4 March 2028. How Cyprus will handle the cards for that year we have not found yet on the pages we could open."
      },
      "source": {
@@ -81,24 +103,46 @@
     {
      "id": "cy-apply",
      "title": {
-      "uk": "Перша заява",
-      "ru": "Первая заявка",
-      "en": "First application"
+      "uk": "Перша заява: лише особисто",
+      "ru": "Первое заявление: только лично",
+      "en": "First application: in person only"
      },
      "text": {
-      "uk": "Заяву приймає Служба притулку, головний офіс у Нікосії. Порядок у 2026 році змінювався, тому перед поїздкою уточніть його у службі.",
-      "ru": "Заявку принимает Служба убежища, главный офис в Никосии. Порядок в 2026 году менялся, поэтому перед поездкой уточните его в службе.",
-      "en": "The Asylum Service takes applications at its headquarters in Nicosia. The procedure changed in 2026, so check with the service before you travel."
+      "uk": "Нові заяви приймають лише особисто в головному офісі Служби у справах притулку в Нікосії. Подати онлайн більше не можна.",
+      "ru": "Новые заявления принимают только лично в центральном офисе Службы убежища в Никосии. Подать онлайн больше нельзя.",
+      "en": "New applications are taken only in person at the head office of the Asylum Service in Nicosia. You can no longer apply online."
      },
      "source": {
       "name": {
-       "uk": "УВКБ ООН, Кіпр",
-       "ru": "УВКБ ООН, Кипр",
-       "en": "UNHCR Cyprus"
+       "uk": "Служба у справах притулку Кіпру, 17.06.2026",
+       "ru": "Служба убежища Кипра, 17.06.2026",
+       "en": "Asylum Service of Cyprus, 17.06.2026"
       },
-      "url": "https://help.unhcr.org/cyprus/people-arriving-from-ukraine/"
+      "url": "https://www.gov.cy/mip-as/en/temporary-protection-extension-announcement/"
      },
-     "checkedOn": "2026-12-29"
+     "checkedOn": "2026-12-31"
+    },
+    {
+     "id": "cy-contact",
+     "title": {
+      "uk": "Зв’язок зі службою",
+      "ru": "Связь со службой",
+      "en": "Contact the service"
+     },
+     "text": {
+      "uk": "Служба у справах притулку: телефон +357 22308501, пошта info@asylum.mip.gov.cy.",
+      "ru": "Служба убежища: телефон +357 22308501, почта info@asylum.mip.gov.cy.",
+      "en": "Asylum Service: phone +357 22308501, email info@asylum.mip.gov.cy."
+     },
+     "source": {
+      "name": {
+       "uk": "Служба у справах притулку Кіпру, 17.06.2026",
+       "ru": "Служба убежища Кипра, 17.06.2026",
+       "en": "Asylum Service of Cyprus, 17.06.2026"
+      },
+      "url": "https://www.gov.cy/mip-as/en/temporary-protection-extension-announcement/"
+     },
+     "checkedOn": "2026-12-31"
     },
     {
      "id": "cy-papers",
@@ -125,8 +169,8 @@
     {
      "id": "cy-card",
      "title": {
-      "uk": "Картка після рішення",
-      "ru": "Карта после решения",
+      "uk": "Посвідка після рішення",
+      "ru": "Вид на жительство после решения",
       "en": "The card after the decision"
      },
      "text": {
@@ -174,7 +218,7 @@
       "en": "Doctor and hospital"
      },
      "text": {
-      "uk": "У державних лікарнях приймають безкоштовно. Візьміть підтвердження про тимчасовий захист або картку проживання.",
+      "uk": "У державних лікарнях приймають безкоштовно. Візьміть підтвердження про тимчасовий захист або посвідку на проживання.",
       "ru": "В государственных больницах принимают бесплатно. Возьмите подтверждение о временной защите или вид на жительство.",
       "en": "Public hospitals see you free of charge. Bring the confirmation of temporary protection or the residence permit."
      },
@@ -231,6 +275,28 @@
       "url": "https://help.unhcr.org/cyprus/people-arriving-from-ukraine/"
      },
      "checkedOn": "2026-12-29"
+    },
+    {
+     "id": "cy-permit",
+     "title": {
+      "uk": "Можна подати й на іншу посвідку",
+      "ru": "Можно подать и на другой вид на жительство",
+      "en": "You can also apply for another permit"
+     },
+     "text": {
+      "uk": "Люди з України, які живуть або хочуть залишитися на Кіпрі, можуть подати не лише на тимчасовий захист, а й на іншу посвідку на проживання через Міграційний департамент. У кожної категорії свої умови.",
+      "ru": "Люди из Украины, которые живут или хотят остаться на Кипре, могут подать не только на временную защиту, но и на другой вид на жительство через Департамент миграции. У каждой категории свои условия.",
+      "en": "People from Ukraine who live or want to stay in Cyprus can apply not only for temporary protection but also for another residence permit through the Migration Department. Each category has its own conditions."
+     },
+     "source": {
+      "name": {
+       "uk": "Міністерство міграції Кіпру, 22.12.2026",
+       "ru": "Министерство миграции Кипра, 22.12.2026",
+       "en": "Migration ministry of Cyprus, 22.12.2026"
+      },
+      "url": "https://www.gov.cy/en/migration/important-information-for-displaced-persons-from-ukraine-regarding-their-legal-stay-in-the-republic-of-cyprus/"
+     },
+     "checkedOn": "2026-12-31"
     },
     {
      "id": "cy-refusal",
@@ -339,8 +405,8 @@
       "en": "Protection in one country only"
      },
      "text": {
-      "uk": "Тимчасовий захист діє одночасно лише в одній країні ЄС. Якщо картка вже є, отримати другу в іншій країні не можна.",
-      "ru": "Временная защита действует одновременно только в одной стране ЕС. Если карта уже есть, получить вторую в другой стране нельзя.",
+      "uk": "Тимчасовий захист діє одночасно лише в одній країні ЄС. Якщо посвідка вже є, отримати другу в іншій країні не можна.",
+      "ru": "Временная защита действует одновременно только в одной стране ЕС. Если вид на жительство уже есть, получить второй в другой стране нельзя.",
       "en": "Temporary protection is valid in one EU country at a time. If you already hold a card, you cannot get a second one in another country."
      },
      "source": {
@@ -361,8 +427,8 @@
       "en": "Trips to Schengen countries"
      },
      "text": {
-      "uk": "Картка Кіпру не дає права їздити до інших країн Шенгену. Перевірте правила для свого паспорта: з біометричним зазвичай можна до 90 днів із 180.",
-      "ru": "Карта Кипра не даёт права ездить в другие страны Шенгена. Проверьте правила для своего паспорта: с биометрическим обычно можно до 90 дней из 180.",
+      "uk": "Посвідка Кіпру не дає права їздити до інших країн Шенгену. Перевірте правила для свого паспорта: з біометричним зазвичай можна до 90 днів із 180.",
+      "ru": "Вид на жительство Кипра не даёт права ездить в другие страны Шенгена. Проверьте правила для своего паспорта: с биометрическим обычно можно до 90 дней из 180.",
       "en": "The Cypriot card does not let you travel to other Schengen countries. Check the rules for your passport: with a biometric one it is usually up to 90 days in 180."
      },
      "source": {
@@ -383,8 +449,8 @@
       "en": "A trip to Ukraine"
      },
      "text": {
-      "uk": "Країна може вирішити, що людина поїхала назовсім, і скасувати картку, якщо та довго відсутня без повідомлення. Строк кожна країна визначає сама. Запитайте Службу притулку до поїздки.",
-      "ru": "Страна может решить, что человек уехал насовсем, и отменить карту, если он долго отсутствует без уведомления. Срок каждая страна определяет сама. Спросите Службу убежища до поездки.",
+      "uk": "Країна може вирішити, що людина поїхала назовсім, і скасувати посвідку, якщо та довго відсутня без повідомлення. Строк кожна країна визначає сама. Запитайте Службу у справах притулку до поїздки.",
+      "ru": "Страна может решить, что человек уехал насовсем, и отменить вид на жительство, если он долго отсутствует без уведомления. Срок каждая страна определяет сама. Спросите Службу убежища до поездки.",
       "en": "A country may decide that you left for good and withdraw the card if you are away long without telling it. Each country sets the period itself. Ask the Asylum Service before you go."
      },
      "source": {
@@ -468,6 +534,28 @@
  ],
  "changes": [
   {
+   "id": "ch-2026-12-22",
+   "date": "2026-12-22",
+   "title": {
+    "uk": "Можна подати й на іншу посвідку",
+    "ru": "Можно подать и на другой вид на жительство",
+    "en": "You can also apply for another permit"
+   },
+   "text": {
+    "uk": "Люди з України, які живуть або хочуть залишитися на Кіпрі, можуть подати не лише на тимчасовий захист, а й на іншу посвідку на проживання через Міграційний департамент. У кожної категорії свої умови.",
+    "ru": "Люди из Украины, которые живут или хотят остаться на Кипре, могут подать не только на временную защиту, но и на другой вид на жительство через Департамент миграции. У каждой категории свои условия.",
+    "en": "People from Ukraine who live or want to stay in Cyprus can apply not only for temporary protection but also for another residence permit through the Migration Department. Each category has its own conditions."
+   },
+   "source": {
+    "name": {
+     "uk": "Міністерство міграції Кіпру, 22.12.2026",
+     "ru": "Министерство миграции Кипра, 22.12.2026",
+     "en": "Migration ministry of Cyprus, 22.12.2026"
+    },
+    "url": "https://www.gov.cy/en/migration/important-information-for-displaced-persons-from-ukraine-regarding-their-legal-stay-in-the-republic-of-cyprus/"
+   }
+  },
+  {
    "id": "ch-2026-12-10",
    "date": "2026-12-10",
    "title": {
@@ -531,6 +619,28 @@
      "en": "Council Decision (EU) 2026/1912"
     },
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601912"
+   }
+  },
+  {
+   "id": "ch-2026-06-17",
+   "date": "2026-06-17",
+   "title": {
+    "uk": "Кіпр продовжив захист до 4 березня 2027",
+    "ru": "Кипр продлил защиту до 4 марта 2027",
+    "en": "Cyprus extended protection until 4 March 2027"
+   },
+   "text": {
+    "uk": "Продовження автоматичне. Нові заяви тепер приймають лише особисто в Нікосії.",
+    "ru": "Продление автоматическое. Новые заявления теперь принимают только лично в Никосии.",
+    "en": "The extension is automatic. New applications are now taken only in person in Nicosia."
+   },
+   "source": {
+    "name": {
+     "uk": "Служба у справах притулку Кіпру, 17.06.2026",
+     "ru": "Служба убежища Кипра, 17.06.2026",
+     "en": "Asylum Service of Cyprus, 17.06.2026"
+    },
+    "url": "https://www.gov.cy/mip-as/en/temporary-protection-extension-announcement/"
    }
   }
  ]
