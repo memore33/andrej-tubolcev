@@ -16,7 +16,7 @@
 <section id="ru" lang="ru">
 <h1>Favoria: политика конфиденциальности</h1>
 <p class="muted"><a href="#en">English</a></p>
-<p class="muted">Действует с 29 декабря 2026 года.</p>
+<p class="muted">Действует с 1 января 2027 года.</p>
 <h2>Кто мы</h2>
 <p>Favoria — приложение для iPhone. Автор и ответственный за данные — Андрей Тубольцев (Венгрия, ЕС). Связь: <a href="mailto:Andrejtubolcev@gmail.com">Andrejtubolcev@gmail.com</a>. Почтовый адрес сообщим по запросу.</p>
 <h2>Коротко</h2>
@@ -26,16 +26,21 @@
   <li>Место приложение узнаёт только после нажатия кнопки, и только чтобы показать ближайшее. Мы его не получаем.</li>
   <li>Доступ к контактам и камере приложение не запрашивает. Фото оно видит только те, которые вы выбрали.</li>
   <li>Когда вы смотрите живые автобусы, телефон обращается напрямую к государственной службе Кипра. Она видит ваш IP-адрес и номер остановки.</li>
+  <li>Правила о документах и цены на билеты обновляются с сайта GitHub. GitHub видит ваш IP-адрес, но не ваши записи.</li>
+  <li>Прогноз погоды даёт Apple Weather. Мы отправляем Apple координаты центра выбранного города, а не ваше место.</li>
+  <li>Вместо печати можно говорить. Микрофон слушает только после вашего нажатия. На некоторых языках вашу речь распознаёт Apple через интернет. Мы звука не получаем.</li>
 </ul>
 <h2>Что хранится на вашем iPhone</h2>
 <ul>
-  <li>ответы при знакомстве: город, цель поездки, гражданин ли вы ЕС, срок пребывания, даты поездки и въезда, отметки о выполненных шагах;</li>
+  <li>ответы при знакомстве: город, цель поездки, гражданин ли вы ЕС, срок пребывания, даты поездки и въезда, отметки о выполненных шагах и даты ваших приездов на Кипр и отъездов, если вы их вписали;</li>
   <li>названия и даты документов и ваши напоминания;</li>
-  <li>события, о которых вы попросили напомнить, и страницы с билетами, которые вы открывали;</li>
+  <li>город, из которого или в который вы ищете билеты, если вы его выбрали;</li>
+  <li>день рождения и годовщина свадьбы, если вы их указали: только день и месяц, без года;</li>
+  <li>события, о которых вы попросили напомнить, и страницы с билетами и бронью столов, которые вы открывали;</li>
   <li>выбранная остановка, напоминание об автобусе, язык, вид приложения и порядок главной страницы;</li>
   <li>технические записи, без которых приложение не работает.</li>
 </ul>
-<p>Если вы делаете резервную копию iPhone в iCloud или на компьютер, данные приложения могут попасть в неё. Этой копией управляете вы и Apple.</p>
+<p>Если вы делаете резервную копию iPhone в iCloud или на компьютер, данные приложения могут попасть в неё. День рождения и годовщина в неё не попадают. Этой копией управляете вы и Apple.</p>
 <h2>Разрешения</h2>
 <p>Каждое разрешение телефон спрашивает отдельно. Без него остальные разделы работают, а отозвать его можно в «Настройках» iPhone.</p>
 <ul>
@@ -44,17 +49,33 @@
   <li><b>Календарь.</b> Приложение добавляет туда дату, когда вы нажали «Добавить в календарь». Прочитать ваш календарь оно не может.</li>
   <li><b>Face ID.</b> Нужен, если вы включили блокировку. Лицо проверяет iPhone, приложение узнаёт только результат.</li>
   <li><b>Уведомления.</b> Напоминания создаёт сам телефон, без нашего сервера.</li>
+  <li><b>Наклон телефона.</b> Картинка воды и песка на Главной движется вслед за наклоном. Отдельного разрешения iPhone для этого не спрашивает. Эти данные не сохраняются и никуда не отправляются, в режиме энергосбережения датчик не используется.</li>
+  <li><b>Микрофон и распознавание речи.</b> Нужны, если вы хотите сказать, а не напечатать. iPhone спросит о них при первом нажатии на микрофон. Подробности в разделе «Голосовой ввод».</li>
 </ul>
-<p>Микрофоном и распознаванием речи эта версия не пользуется.</p>
+<h2>Голосовой ввод</h2>
+<p>Микрофон включается, только когда вы нажали на него в поле. Он выключается, когда вы нажали ещё раз, молчите 15 секунд, ушли со страницы или свернули приложение, и не позже чем через 3 минуты. Пока он слушает, под полем это написано.</p>
+<p>Ваши слова становятся текстом в поле, и вы можете их исправить. Приложение не записывает звук в файл, не хранит его и не отправляет нам.</p>
+<p>Где распознаётся речь, зависит от языка и модели iPhone:</p>
+<ul>
+  <li><b>На самом iPhone.</b> Если телефон умеет распознавать ваш язык сам, звук с него не уходит. По списку Apple так могут работать русский, английский и иврит.</li>
+  <li><b>У Apple через интернет.</b> Если телефон этого не умеет, звук вашей речи уходит на серверы Apple, и Apple возвращает текст. Сейчас это украинский, греческий и польский, а на некоторых моделях могут быть и другие языки. Перед первой такой записью приложение предупреждает об этом под полем, и запись начинается, только если вы нажмёте на микрофон ещё раз. Ваш ответ хранится на телефоне.</li>
+</ul>
+<p>Apple обрабатывает эти данные по <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">своим правилам о Siri и диктовке</a>. Мы не получаем от Apple ни звука, ни сведений о вас, только готовый текст в поле на вашем телефоне.</p>
+<p>Не диктуйте пароли, данные банковских карт и сведения о здоровье.</p>
+<p>Мы опираемся на ваше согласие (статья 6(1)(a) GDPR): вы даёте его, когда разрешаете микрофон и распознавание речи. Отозвать его можно в «Настройках» iPhone → «Конфиденциальность и безопасность» → «Микрофон» и «Распознавание речи». Печатать можно всегда.</p>
 <h2>Живые автобусы</h2>
 <p>Когда вы выбрали остановку и открыли раздел «Рядом», телефон отправляет запрос службе данных об автобусах и повторяет его каждую минуту, пока раздел открыт. Её данные публикуют Министерство транспорта, связи и работ Кипра и Motion Bus Card.</p>
 <p>Служба получает номер остановки, время запроса, слово «citykey», ваш IP-адрес и обычные сведения о запросе, например версию приложения и системы. Ваши координаты, имя и другие записи не передаются.</p>
 <p>Соединение не зашифровано: служба принимает запросы по обычному адресу http. Владелец сети, например публичного Wi-Fi, может увидеть номер остановки. Мы не управляем службой и не знаем, сколько она хранит запросы.</p>
-<p>Чтобы запросов не было, не выбирайте остановку или нажмите «Изменить» рядом с выбранной. Остальные разделы продолжат работать. Мы опираемся на наш законный интерес: показать табло, которое вы запросили (статья 6(1)(f) GDPR).</p>
+<p>Чтобы запросов к службе автобусов не было, не выбирайте остановку или нажмите «Изменить» рядом с выбранной. Остальные разделы продолжат работать. Мы опираемся на наш законный интерес: показать табло, которое вы запросили (статья 6(1)(f) GDPR).</p>
+<h2>Обновление правил и цен</h2>
+<p>Правила, например о временной защите и продлении вида на жительство, меняются. Поэтому при открытии, не чаще раза в шесть часов, приложение скачивает с GitHub Pages файлы с текстами этих правил. Когда вы открываете «Путешествия», оно так же, не чаще раза в шесть часов, скачивает файл с ценами на авиабилеты. Если вы попросили сообщить, когда билет подешевеет, оно читает этот файл и в фоне. Все получают одни и те же файлы, а город, который вы выбрали для билетов, остаётся на iPhone.</p>
+<p>GitHub получает ваш IP-адрес, время запроса и обычные сведения о нём, например версию приложения и системы. Ваши ответы, документы и место не передаются. Мы этих данных не видим. GitHub обрабатывает их по <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">своей политике</a>.</p>
+<p>Без интернета приложение показывает последние сохранённые правила. Мы опираемся на наш законный интерес: показывать вам действующие правила и свежие цены (статья 6(1)(f) GDPR).</p>
 <h2>Apple</h2>
 <p>Приложение распространяет Apple. Если в настройках iPhone вы разрешили делиться данными с разработчиками, Apple может передавать нам отчёты о сбоях без вашего имени. Эти данные Apple обрабатывает по <a href="https://www.apple.com/legal/privacy/">своей политике</a>.</p>
 <h2>Ссылки</h2>
-<p>Официальные страницы, билеты, карты Apple и другие ссылки открывают чужие сайты и приложения. Карты получают адрес или координаты места, которое вы открыли, но не ваше положение от нас. Там действуют их правила.</p>
+<p>Официальные страницы, билеты, бронь столов, карты Apple и другие ссылки открывают чужие сайты и приложения. Карты получают адрес или координаты места, которое вы открыли, но не ваше положение от нас. Там действуют их правила.</p>
 <h2>Письма в поддержку</h2>
 <p>Если вы напишете нам, мы получим ваш адрес и содержание письма. Приложение само подставляет в письмо версию приложения, версию iOS, вид устройства и язык, вы можете их стереть. Письмо нужно, чтобы ответить (статья 6(1)(f) GDPR). Мы удаляем переписку не позднее чем через 90 дней после последнего письма. Почта работает на Gmail, поэтому письма обрабатывает и Google. Не присылайте паспорт, вид на жительство и другие документы.</p>
 <p>Страницы политики и поддержки размещены на GitHub Pages. GitHub может записывать IP-адрес посетителя для работы и защиты сайта.</p>
@@ -77,7 +98,7 @@
 <hr>
 <section id="en" lang="en">
 <h1>Favoria: Privacy Policy</h1>
-<p class="muted">Effective 29 December 2026.</p>
+<p class="muted">Effective 1 January 2027.</p>
 <h2>Who we are</h2>
 <p>Favoria is an iPhone app by Andrej Tubolcev (Hungary, EU), the data controller. Contact: <a href="mailto:Andrejtubolcev@gmail.com">Andrejtubolcev@gmail.com</a>. Our postal address is available on request.</p>
 <h2>In short</h2>
@@ -87,16 +108,21 @@
   <li>The app finds out where you are only after you tap a button, and only to show what is nearest. We do not receive your location.</li>
   <li>The app does not ask for access to your contacts or camera. It sees only the photos you pick.</li>
   <li>When you view live buses, your phone contacts a Cyprus state service directly. It sees your IP address and the stop number.</li>
+  <li>Rules about papers and ticket prices are updated from GitHub. GitHub sees your IP address but not your entries.</li>
+  <li>The weather forecast comes from Apple Weather. We send Apple the coordinates of the centre of the town you choose, not your location.</li>
+  <li>You can speak instead of typing. The microphone listens only after you tap it. In some languages Apple recognises your speech over the internet. We do not receive the sound.</li>
 </ul>
 <h2>What is stored on your iPhone</h2>
 <ul>
-  <li>your answers at the start: city, purpose of the trip, whether you are an EU citizen, length of stay, trip and arrival dates, and completed steps;</li>
+  <li>your answers at the start: city, purpose of the trip, whether you are an EU citizen, length of stay, trip and arrival dates, completed steps, and the dates you came to and left Cyprus, if you wrote them down;</li>
   <li>the names and dates of your documents, and your reminders;</li>
-  <li>events you asked to be reminded of, and ticket pages you opened;</li>
+  <li>the town you look for flights to or from, if you chose one;</li>
+  <li>your birthday and wedding anniversary, if you told them: only the day and the month, without the year;</li>
+  <li>events you asked to be reminded of, and ticket and table booking pages you opened;</li>
   <li>your chosen bus stop, bus reminder, language, style and the order of the home page;</li>
   <li>technical records the app needs to work.</li>
 </ul>
-<p>If you back up your iPhone to iCloud or a computer, the app’s data may be included. You and Apple control that backup.</p>
+<p>If you back up your iPhone to iCloud or a computer, the app’s data may be included. Your birthday and anniversary are left out of it. You and Apple control that backup.</p>
 <h2>Permissions</h2>
 <p>The phone asks for each permission separately. The rest of the app works without it, and you can withdraw it in iPhone Settings.</p>
 <ul>
@@ -105,17 +131,33 @@
   <li><b>Calendar.</b> The app adds a date when you tap “Add to the calendar”. It cannot read your calendar.</li>
   <li><b>Face ID.</b> Used if you switch the lock on. The iPhone checks your face and the app learns only the result.</li>
   <li><b>Notifications.</b> Your phone creates the reminders itself, without a server of ours.</li>
+  <li><b>Tilt of the phone.</b> The water and sand pictured on Home move as you tilt the phone. The iPhone does not ask for a permission for this. The readings are not stored or sent anywhere, and in Low Power Mode the sensor is not used.</li>
+  <li><b>Microphone and speech recognition.</b> Needed if you want to speak instead of typing. The iPhone asks for them when you first tap the microphone. Details are in “Speaking instead of typing”.</li>
 </ul>
-<p>This version does not use the microphone or speech recognition.</p>
+<h2>Speaking instead of typing</h2>
+<p>The microphone turns on only when you tap it in a field. It turns off when you tap again, are silent for 15 seconds, leave the page or switch away from the app, and after 3 minutes at the latest. While it listens, the app says so below the field.</p>
+<p>Your words become text in the field and you can correct them. The app does not save the sound to a file, does not keep it and does not send it to us.</p>
+<p>Where your speech is recognised depends on the language and the iPhone model:</p>
+<ul>
+  <li><b>On the iPhone itself.</b> If the phone can recognise your language by itself, the sound does not leave it. According to Apple’s list, Russian, English and Hebrew can work this way.</li>
+  <li><b>By Apple over the internet.</b> If the phone cannot, the sound of your speech goes to Apple’s servers and Apple returns the text. At present this applies to Ukrainian, Greek and Polish, and on some models it may apply to other languages. Before the first such recording the app tells you so below the field, and it starts only if you tap the microphone again. Your answer is stored on the phone.</li>
+</ul>
+<p>Apple handles this data under <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">its own rules on Siri and Dictation</a>. We receive neither the sound nor information about you from Apple: only the finished text appears in the field on your phone.</p>
+<p>Do not dictate passwords, bank card details or health information.</p>
+<p>We rely on your consent (Article 6(1)(a) GDPR): you give it when you allow the microphone and speech recognition. You can withdraw it in iPhone Settings → Privacy &amp; Security → Microphone and Speech Recognition. You can always type instead.</p>
 <h2>Live buses</h2>
 <p>When you have chosen a stop and open the Nearby section, your phone sends a request to the bus data service and repeats it every minute while the section is open. Its data is published by the Ministry of Transport, Communications and Works of Cyprus and Motion Bus Card.</p>
 <p>The service receives the stop number, the time of the request, the word “citykey”, your IP address and standard request details such as the app and system version. Your coordinates, name and other entries are not sent.</p>
 <p>The connection is not encrypted: the service accepts requests over a plain http address. Whoever runs the network, for example public Wi-Fi, may see the stop number. We do not control the service and do not know how long it keeps requests.</p>
-<p>To avoid these requests, do not choose a stop, or tap “Change” next to the chosen one. The rest of the app keeps working. We rely on our legitimate interest in showing the departures you asked for (Article 6(1)(f) GDPR).</p>
+<p>To avoid requests to the bus service, do not choose a stop, or tap “Change” next to the chosen one. The rest of the app keeps working. We rely on our legitimate interest in showing the departures you asked for (Article 6(1)(f) GDPR).</p>
+<h2>Updates of rules and prices</h2>
+<p>Rules change, for example those on temporary protection and on renewing a residence permit. So when you open the app, at most once every six hours, it downloads files with the text of these rules from GitHub Pages. When you open Travel it also downloads a file with flight prices, again at most once every six hours. If you asked to be told when a ticket gets cheaper, it reads this file in the background too. Everybody gets the same files, and the town you chose for your tickets stays on the iPhone.</p>
+<p>GitHub receives your IP address, the time of the request and standard request details such as the app and system version. Your answers, documents and location are not sent. We do not see this data. GitHub handles it under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">its own policy</a>.</p>
+<p>Without internet the app shows the last saved rules. We rely on our legitimate interest in showing you the rules in force and recent prices (Article 6(1)(f) GDPR).</p>
 <h2>Apple</h2>
 <p>Apple distributes the app. If you chose in iPhone settings to share data with app developers, Apple may give us crash reports without your name. Apple handles this data under <a href="https://www.apple.com/legal/privacy/">its own policy</a>.</p>
 <h2>Links</h2>
-<p>Official pages, tickets, Apple Maps and other links open sites and apps run by others. Maps receives the address or coordinates of the place you opened, not your own location from us. Their own rules apply there.</p>
+<p>Official pages, tickets, table bookings, Apple Maps and other links open sites and apps run by others. Maps receives the address or coordinates of the place you opened, not your own location from us. Their own rules apply there.</p>
 <h2>Emails to support</h2>
 <p>If you write to us, we receive your address and your message. The app fills in the app version, iOS version, kind of device and language, and you can delete them. We need your message to reply (Article 6(1)(f) GDPR). We delete the correspondence no later than 90 days after the last message. Our mailbox runs on Gmail, so Google also handles these messages. Please do not send passports, residence permits or other documents.</p>
 <p>The policy and support pages are hosted on GitHub Pages. GitHub may log visitors’ IP addresses to run and protect the site.</p>
@@ -135,6 +177,6 @@
 <h2>Changes</h2>
 <p>If the app starts to collect new data, we will update this text before releasing that version and change the date at the top.</p>
 </section>
-<p class="muted"><a href="../support/">Поддержка / Support</a></p>
+<p class="muted"><a href="../support/">Поддержка / Support</a> · <a href="../terms/">Условия / Terms</a></p>
 </body>
 </html>
