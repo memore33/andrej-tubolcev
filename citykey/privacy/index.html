@@ -26,7 +26,8 @@
   <li>Место приложение узнаёт только после нажатия кнопки, и только чтобы показать ближайшее. Мы его не получаем.</li>
   <li>Доступ к контактам и камере приложение не запрашивает. Фото оно видит только те, которые вы выбрали.</li>
   <li>Когда вы смотрите живые автобусы, телефон обращается напрямую к государственной службе Кипра. Она видит ваш IP-адрес и номер остановки.</li>
-  <li>Правила о документах и цены на билеты обновляются с сайта GitHub. GitHub видит ваш IP-адрес, но не ваши записи.</li>
+  <li>На странице «Кипр сегодня» телефон сам спрашивает курс, цену бензина, воздух, море и землетрясения у официальных служб. Они видят ваш IP-адрес, но не ваше место и не ваши записи.</li>
+  <li>Правила о документах, афиша и цены на билеты обновляются с сайта GitHub. GitHub видит ваш IP-адрес, но не ваши записи.</li>
   <li>Прогноз погоды даёт Apple Weather. Мы отправляем Apple координаты центра выбранного города, а не ваше место.</li>
   <li>Вместо печати можно говорить. Микрофон слушает только после вашего нажатия. На некоторых языках вашу речь распознаёт Apple через интернет. Мы звука не получаем.</li>
 </ul>
@@ -37,6 +38,7 @@
   <li>город, из которого или в который вы ищете билеты, если вы его выбрали;</li>
   <li>день рождения и годовщина свадьбы, если вы их указали: только день и месяц, без года;</li>
   <li>события, о которых вы попросили напомнить, и страницы с билетами и бронью столов, которые вы открывали;</li>
+  <li>валюта и место на побережье, выбранные на странице «Кипр сегодня»;</li>
   <li>выбранная остановка, напоминание об автобусе, язык, вид приложения и порядок главной страницы;</li>
   <li>технические записи, без которых приложение не работает.</li>
 </ul>
@@ -68,8 +70,19 @@
 <p>Служба получает номер остановки, время запроса, слово «citykey», ваш IP-адрес и обычные сведения о запросе, например версию приложения и системы. Ваши координаты, имя и другие записи не передаются.</p>
 <p>Соединение не зашифровано: служба принимает запросы по обычному адресу http. Владелец сети, например публичного Wi-Fi, может увидеть номер остановки. Мы не управляем службой и не знаем, сколько она хранит запросы.</p>
 <p>Чтобы запросов к службе автобусов не было, не выбирайте остановку или нажмите «Изменить» рядом с выбранной. Остальные разделы продолжат работать. Мы опираемся на наш законный интерес: показать табло, которое вы запросили (статья 6(1)(f) GDPR).</p>
+<h2>Кипр сегодня</h2>
+<p>Пока эта страница открыта, телефон напрямую спрашивает свежие данные у служб, которые их публикуют. В фоне он этого не делает.</p>
+<ul>
+  <li>Курс валют: Европейский центральный банк, таможня Кипра (портал data.gov.cy), Национальный банк Украины. Какую из них спросить, зависит от выбранной валюты.</li>
+  <li>Средние цены на топливо: Европейская комиссия.</li>
+  <li>Воздух и пыль: Департамент инспекции труда Кипра.</li>
+  <li>Температура моря: Copernicus Marine. В запросе участок карты у одного из шести мест побережья, сначала это место, ближайшее к выбранному городу.</li>
+  <li>Землетрясения: Департамент геологической службы Кипра.</li>
+</ul>
+<p>Каждая служба получает ваш IP-адрес, время запроса и обычные сведения о нём. Ваши координаты, сумма, которую вы ввели, и другие записи не передаются. Мы этих запросов не видим и не знаем, сколько служба их хранит. Чтобы запросов не было, не открывайте эту страницу. Мы опираемся на наш законный интерес: показать данные, которые вы открыли (статья 6(1)(f) GDPR).</p>
+<p>Табло аэропортов и страницы об отключениях света и воды открываются внутри приложения, как в Safari, только после вашего нажатия. Там действуют правила владельца страницы, в том числе о cookies.</p>
 <h2>Обновление правил и цен</h2>
-<p>Правила, например о временной защите и продлении вида на жительство, меняются. Поэтому при открытии, не чаще раза в шесть часов, приложение скачивает с GitHub Pages файлы с текстами этих правил. Когда вы открываете «Путешествия», оно так же, не чаще раза в шесть часов, скачивает файл с ценами на авиабилеты. Если вы попросили сообщить, когда билет подешевеет, оно читает этот файл и в фоне. Все получают одни и те же файлы, а город, который вы выбрали для билетов, остаётся на iPhone.</p>
+<p>Правила, например о временной защите и продлении вида на жительство, меняются. Поэтому при открытии, не чаще раза в шесть часов, приложение скачивает с GitHub Pages файлы с текстами этих правил и афишу. Когда вы открываете «Путешествия», оно так же, не чаще раза в шесть часов, скачивает файл с ценами на авиабилеты. Если вы попросили сообщить, когда билет подешевеет, оно читает этот файл и в фоне. Все получают одни и те же файлы, а город, который вы выбрали для билетов, остаётся на iPhone.</p>
 <p>GitHub получает ваш IP-адрес, время запроса и обычные сведения о нём, например версию приложения и системы. Ваши ответы, документы и место не передаются. Мы этих данных не видим. GitHub обрабатывает их по <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">своей политике</a>.</p>
 <p>Без интернета приложение показывает последние сохранённые правила. Мы опираемся на наш законный интерес: показывать вам действующие правила и свежие цены (статья 6(1)(f) GDPR).</p>
 <h2>Apple</h2>
@@ -108,7 +121,8 @@
   <li>The app finds out where you are only after you tap a button, and only to show what is nearest. We do not receive your location.</li>
   <li>The app does not ask for access to your contacts or camera. It sees only the photos you pick.</li>
   <li>When you view live buses, your phone contacts a Cyprus state service directly. It sees your IP address and the stop number.</li>
-  <li>Rules about papers and ticket prices are updated from GitHub. GitHub sees your IP address but not your entries.</li>
+  <li>On the page “Cyprus today” your phone itself asks official services for exchange rates, fuel prices, air, sea and earthquakes. They see your IP address but not your location or your entries.</li>
+  <li>Rules about papers, the events list and ticket prices are updated from GitHub. GitHub sees your IP address but not your entries.</li>
   <li>The weather forecast comes from Apple Weather. We send Apple the coordinates of the centre of the town you choose, not your location.</li>
   <li>You can speak instead of typing. The microphone listens only after you tap it. In some languages Apple recognises your speech over the internet. We do not receive the sound.</li>
 </ul>
@@ -119,6 +133,7 @@
   <li>the town you look for flights to or from, if you chose one;</li>
   <li>your birthday and wedding anniversary, if you told them: only the day and the month, without the year;</li>
   <li>events you asked to be reminded of, and ticket and table booking pages you opened;</li>
+  <li>the currency and the place on the coast you chose on “Cyprus today”;</li>
   <li>your chosen bus stop, bus reminder, language, style and the order of the home page;</li>
   <li>technical records the app needs to work.</li>
 </ul>
@@ -150,8 +165,19 @@
 <p>The service receives the stop number, the time of the request, the word “citykey”, your IP address and standard request details such as the app and system version. Your coordinates, name and other entries are not sent.</p>
 <p>The connection is not encrypted: the service accepts requests over a plain http address. Whoever runs the network, for example public Wi-Fi, may see the stop number. We do not control the service and do not know how long it keeps requests.</p>
 <p>To avoid requests to the bus service, do not choose a stop, or tap “Change” next to the chosen one. The rest of the app keeps working. We rely on our legitimate interest in showing the departures you asked for (Article 6(1)(f) GDPR).</p>
+<h2>Cyprus today</h2>
+<p>While this page is open, your phone asks the services that publish the data directly. It does not do so in the background.</p>
+<ul>
+  <li>Exchange rates: the European Central Bank, Cyprus Customs (the data.gov.cy portal) and the National Bank of Ukraine. Which one is asked depends on the currency you choose.</li>
+  <li>Average fuel prices: the European Commission.</li>
+  <li>Air and dust: the Department of Labour Inspection of Cyprus.</li>
+  <li>Sea temperature: Copernicus Marine. The request names a square of the map at one of six places on the coast, at first the one nearest to the town you chose.</li>
+  <li>Earthquakes: the Geological Survey Department of Cyprus.</li>
+</ul>
+<p>Each service receives your IP address, the time of the request and standard request details. Your coordinates, the amount you type and your other entries are not sent. We do not see these requests and do not know how long a service keeps them. To avoid them, do not open this page. We rely on our legitimate interest in showing the data you opened (Article 6(1)(f) GDPR).</p>
+<p>Airport boards and pages about power and water cuts open inside the app, as in Safari, only after you tap. The rules of the page’s owner apply there, including those on cookies.</p>
 <h2>Updates of rules and prices</h2>
-<p>Rules change, for example those on temporary protection and on renewing a residence permit. So when you open the app, at most once every six hours, it downloads files with the text of these rules from GitHub Pages. When you open Travel it also downloads a file with flight prices, again at most once every six hours. If you asked to be told when a ticket gets cheaper, it reads this file in the background too. Everybody gets the same files, and the town you chose for your tickets stays on the iPhone.</p>
+<p>Rules change, for example those on temporary protection and on renewing a residence permit. So when you open the app, at most once every six hours, it downloads files with the text of these rules and the events list from GitHub Pages. When you open Travel it also downloads a file with flight prices, again at most once every six hours. If you asked to be told when a ticket gets cheaper, it reads this file in the background too. Everybody gets the same files, and the town you chose for your tickets stays on the iPhone.</p>
 <p>GitHub receives your IP address, the time of the request and standard request details such as the app and system version. Your answers, documents and location are not sent. We do not see this data. GitHub handles it under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">its own policy</a>.</p>
 <p>Without internet the app shows the last saved rules. We rely on our legitimate interest in showing you the rules in force and recent prices (Article 6(1)(f) GDPR).</p>
 <h2>Apple</h2>
